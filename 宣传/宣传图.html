@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>聚合英语 · 宣传图</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1440px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+    background:#0b1220;color:#e8eefc;
+  }
+  .poster{
+    position:relative;width:1080px;height:1440px;padding:64px 72px 0;
+    background:
+      radial-gradient(900px 520px at 88% -8%, rgba(56,189,248,.34), transparent 62%),
+      radial-gradient(760px 520px at -10% 22%, rgba(99,102,241,.34), transparent 60%),
+      radial-gradient(760px 520px at 60% 108%, rgba(16,185,129,.24), transparent 62%),
+      linear-gradient(168deg,#0b1220 0%,#101a30 46%,#0b1220 100%);
+    display:flex;flex-direction:column;
+  }
+  .grid-lines{
+    position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 55px,rgba(148,180,255,.075) 55px,rgba(148,180,255,.075) 56px);
+  }
+  .glow{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+  .glow.a{width:360px;height:360px;right:-90px;top:120px;background:rgba(56,189,248,.30)}
+  .glow.b{width:300px;height:300px;left:-90px;bottom:180px;background:rgba(139,92,246,.28)}
+
+  .head{position:relative;display:flex;align-items:center;gap:22px;z-index:2}
+  .logo{
+    width:96px;height:96px;border-radius:26px;flex:0 0 auto;
+    background:linear-gradient(140deg,#38bdf8,#6366f1 62%,#8b5cf6);
+    display:flex;align-items:center;justify-content:center;
+    font-size:50px;font-weight:800;color:#05121f;
+    box-shadow:0 16px 40px rgba(56,189,248,.35),inset 0 2px 0 rgba(255,255,255,.45);
+  }
+  .brand h1{font-size:74px;line-height:1.02;letter-spacing:.01em;font-weight:800;
+    background:linear-gradient(96deg,#ffffff 6%,#bae6fd 48%,#a5b4fc 92%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .brand .en{margin-top:10px;font-family:Georgia,serif;font-size:23px;letter-spacing:.34em;
+    text-transform:uppercase;color:#8fb4e8}
+
+  .slogan{position:relative;z-index:2;margin-top:40px;font-size:40px;line-height:1.5;font-weight:700;color:#f2f7ff}
+  .slogan em{font-style:normal;color:#7dd3fc}
+  .slogan .dim{color:#93a7c6;font-weight:600}
+
+  .tags{position:relative;z-index:2;display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .tag{font-size:21px;font-weight:700;padding:10px 20px;border-radius:999px;
+    border:1px solid rgba(125,211,252,.45);background:rgba(56,189,248,.13);color:#bae6fd}
+  .tag.g{border-color:rgba(52,211,153,.45);background:rgba(16,185,129,.14);color:#a7f3d0}
+  .tag.v{border-color:rgba(167,139,250,.45);background:rgba(139,92,246,.15);color:#ddd6fe}
+
+  .feats{position:relative;z-index:2;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .feat{display:flex;gap:13px;align-items:flex-start;padding:16px 20px;border-radius:18px;
+    background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.035));
+    border:1px solid rgba(148,180,255,.18)}
+  .feat .ic{width:42px;height:42px;border-radius:13px;flex:0 0 auto;display:flex;align-items:center;
+    justify-content:center;font-size:22px;background:rgba(56,189,248,.16);border:1px solid rgba(125,211,252,.32)}
+  .feat .tx b{display:block;font-size:24px;letter-spacing:.01em}
+  .feat .tx span{display:block;margin-top:5px;font-size:17px;line-height:1.45;color:#9db2d1}
+
+  .stats{position:relative;z-index:2;margin-top:26px;display:flex;gap:14px}
+  .stat{flex:1 1 0;text-align:center;padding:20px 10px;border-radius:16px;
+    background:rgba(15,26,48,.72);border:1px solid rgba(148,180,255,.2)}
+  .stat b{display:block;font-family:Georgia,serif;font-size:38px;color:#7dd3fc}
+  .stat span{display:block;margin-top:6px;font-size:17px;color:#9db2d1}
+
+  .spacer{flex:1 1 auto}
+
+  .cta{position:relative;z-index:2;margin-top:26px;display:flex;align-items:center;gap:24px;
+    padding:28px 34px;border-radius:22px;
+    background:linear-gradient(120deg,rgba(56,189,248,.20),rgba(99,102,241,.22));
+    border:1px solid rgba(125,211,252,.42)}
+  .cta .qr{width:132px;height:132px;border-radius:16px;flex:0 0 auto;background:#fff;
+    padding:8px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+  .cta .qr img{display:block;width:100%;height:100%;border-radius:8px}
+  .cta .txt .lbl{font-size:19px;color:#bae6fd;letter-spacing:.06em}
+  .cta .txt .url{margin-top:8px;font-family:Georgia,serif;font-size:50px;font-weight:800;color:#fff;letter-spacing:.01em}
+  .cta .txt .sub{margin-top:10px;font-size:19px;color:#a9c0e0}
+
+  .foot{position:relative;z-index:2;margin-top:22px;padding:20px 4px 34px;display:flex;
+    justify-content:space-between;align-items:center;font-size:18px;color:#7d92b3;
+    border-top:1px dashed rgba(148,180,255,.22)}
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="grid-lines"></div>
+  <div class="glow a"></div>
+  <div class="glow b"></div>
+
+  <div class="head">
+    <div class="logo">英</div>
+    <div class="brand">
+      <h1>聚合英语</h1>
+      <div class="en">Juhe English</div>
+    </div>
+  </div>
+
+  <div class="slogan">
+    一个网页，装下<em>整个英语学习流程</em><br>
+    <span class="dim">不用装 App · 不用注册 · 打开就能学</span>
+  </div>
+
+  <div class="tags">
+    <span class="tag g">完全离线</span>
+    <span class="tag">数据存本地</span>
+    <span class="tag v">手机 / 平板 / 电脑</span>
+    <span class="tag">永久免费</span>
+  </div>
+
+  <div class="feats">
+    <div class="feat"><div class="ic">📚</div><div class="tx"><b>分学段词库</b><span>小学到考研，含音标、释义、例句、近反义；可按词性 / 场景筛</span></div></div>
+    <div class="feat"><div class="ic">🎬</div><div class="tx"><b>影视 · 文学库</b><span>按类型 / 难度 / 年代筛，一键跳 B 站、腾讯、爱奇艺去观看</span></div></div>
+    <div class="feat"><div class="ic">📝</div><div class="tx"><b>单词笔记</b><span>像真笔记本一样排线，直接打印或存成 PDF 带走</span></div></div>
+    <div class="feat"><div class="ic">🎤</div><div class="tx"><b>按住跟读</b><span>按住说话、松手判定，语音识别当场告诉你读得准不准</span></div></div>
+    <div class="feat"><div class="ic">🔁</div><div class="tx"><b>错题本 · 复习</b><span>答错自动收集并去重，随机抽词、智能判分、进度自动保存</span></div></div>
+    <div class="feat"><div class="ic">🧩</div><div class="tx"><b>构词法 · 语法</b><span>词根词缀、比较级最高级、动词变形、好词好句与作文素材</span></div></div>
+    <div class="feat"><div class="ic">🔍</div><div class="tx"><b>拍照识别</b><span>拍照或传图，浏览器直接认字，词库自动纠错</span></div></div>
+    <div class="feat"><div class="ic">✍️</div><div class="tx"><b>文本标注</b><span>粘一段英文，标出词库内外单词，生词随手补录</span></div></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>8576</b><span>词条</span></div>
+    <div class="stat"><b>212</b><span>部影视</span></div>
+    <div class="stat"><b>199</b><span>本文学</span></div>
+    <div class="stat"><b>0</b><span>联网 / 注册</span></div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="cta">
+    <div class="qr"><img src="二维码.png" alt="扫码打开 littlegbrc.cn"></div>
+    <div class="txt">
+      <div class="lbl">电脑 / 平板 / 手机 浏览器打开</div>
+      <div class="url">littlegbrc.cn</div>
+      <div class="sub">已绑定域名 · 无需安装 · 离线可用</div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>聚合英语 · 离线单页学习工具</span>
+    <span>littlegbrc.cn</span>
+  </div>
+</div>
+</body>
+</html>
