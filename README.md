@@ -155,16 +155,16 @@ python -m http.server 8080
 
 ## 引用的资源与接口
 
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
-- [object Object]
+- [哔哩哔哩搜索（影视库跳转）](https://search.bilibili.com/all?keyword=)
+- [腾讯视频搜索（影视库跳转）](https://v.qq.com/x/search/?q=)
+- [爱奇艺搜索（影视库跳转）](https://so.iqiyi.com/so/q_)
+- [优酷搜索（影视库跳转）](https://so.youku.com/search_video/q_)
+- [芒果 TV 搜索（影视库跳转）](https://so.mgtv.com/so?k=)
+- [豆瓣电影搜索（影视库跳转）](https://search.douban.com/movie/subject_search?search_text=)
+- [豆瓣读书搜索（文学库跳转）](https://search.douban.com/book/subject_search?search_text=)
+- [微信读书搜索（文学库跳转）](https://weread.qq.com/web/search/books?keyword=)
+- [京东图书搜索（文学库跳转）](https://search.jd.com/Search?keyword=)
+- [当当图书搜索（文学库跳转）](http://search.dangdang.com/?key=)
 
 ## 关于 Vibe Coding
 
