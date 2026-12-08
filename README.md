@@ -132,11 +132,15 @@
 https://github.com/XxxGBRCxxX/english-aggregator/raw/main/dist/jucheng-english-chatpopup.zip
 ```
 
-[点此直接下载](https://github.com/XxxGBRCxxX/english-aggregator/raw/main/dist/jucheng-english-chatpopup.zip)（1,928,583 字节 / 1.84 MB）—— 也可以到仓库 dist/ 目录自己取。
+[点此直接下载](https://github.com/XxxGBRCxxX/english-aggregator/raw/main/dist/jucheng-english-chatpopup.zip)（1,928,583 字节 / 1.8 MB）—— 也可以到仓库 dist/ 目录自己取。
 
 ```
 SHA256  c4381981fb6146adee600c978661cb3b0ed39adc0f1fe06b49e2fc38c46b273f
 ```
+
+更新于 2026-12-08（文件在仓库里最后一次变化的时间）。
+
+打不开 GitHub 时把下载地址套一层镜像：`https://gh-proxy.com/` + 原地址（服务器直出）。
 
 解压后双击 exe 即可用（内置 Edge WebView2，Win10/11 自带运行时）。
 
