@@ -149,13 +149,13 @@ python -m http.server 8080
 
 本项目在设计与实现过程中参考了以下开源项目与技术资料：
 
-- [Tesseract.js（浏览器端 OCR，按 CDN 懒加载）](https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js)
-- [KyleBing/english-vocabulary（英语词库（四六级/考研/托福等词表，数据参考））](https://github.com/KyleBing/english-vocabulary)
-- [mahavivo/english-wordlists（开源英文词表整理（词表字段与分级参考））](https://github.com/mahavivo/english-wordlists)
-- [JavaProgrammerLB/cet-word-list（CET 四六级词表（词条与释义格式参考））](https://github.com/JavaProgrammerLB/cet-word-list)
-- [RealKai42/qwerty-learner（打字背单词产品的交互与词库组织方式参考）](https://github.com/RealKai42/qwerty-learner)
-- [hehonghui/en_dict（离线英文词典数据（释义结构参考））](https://github.com/hehonghui/en_dict)
-- [cuttlin/Vocabulary-of-CET-4（CET-4 词表补充）](https://github.com/cuttlin/Vocabulary-of-CET-4)
+- [Tesseract.js](https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js) — 浏览器端 OCR，按 CDN 懒加载
+- [KyleBing/english-vocabulary](https://github.com/KyleBing/english-vocabulary) — 英语词库（四六级/考研/托福等词表，数据参考）
+- [mahavivo/english-wordlists](https://github.com/mahavivo/english-wordlists) — 开源英文词表整理（词表字段与分级参考）
+- [JavaProgrammerLB/cet-word-list](https://github.com/JavaProgrammerLB/cet-word-list) — CET 四六级词表（词条与释义格式参考）
+- [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) — 打字背单词产品的交互与词库组织方式参考
+- [hehonghui/en_dict](https://github.com/hehonghui/en_dict) — 离线英文词典数据（释义结构参考）
+- [cuttlin/Vocabulary-of-CET-4](https://github.com/cuttlin/Vocabulary-of-CET-4) — CET-4 词表补充
 
 感谢原作者的公开工作。
 
