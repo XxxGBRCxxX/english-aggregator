@@ -1,0 +1,9 @@
+{
+  "name": "english-aggregator",
+  "version": "1.2.0",
+  "label": "v1.2.0",
+  "dist": {
+    "file": "dist/jucheng-english-chatpopup.zip",
+    "bytes": 1928583
+  }
+}
